@@ -1,0 +1,40 @@
+.header{
+    /*en vez de px coloca % para que ocupe la gran parte del html*/
+    width: 100%;
+    float: left;
+    height: 70px;
+    background-color: red;
+}
+
+.siderbar{
+    width: 25%;
+    float: left;
+    height: 700px;
+    background-color: pink;
+}
+
+.content{
+    width: 75%;
+    float: left;
+    background-color: brown;
+    height: 700px;
+}
+
+.footer{
+    width: 100%;
+    float: left;
+    height: 40px;
+    background-color: yellowgreen;
+}
+
+.box{
+    width: 200px;
+    height: 200px;
+    /*para poder ver las cajas dentro del html*/
+    background-color: darkgray;
+    /*Margen*/
+    margin: 10px;
+    /*Elemento flotante*/
+    float: left; /*la que mas se usa es left*/
+}
+

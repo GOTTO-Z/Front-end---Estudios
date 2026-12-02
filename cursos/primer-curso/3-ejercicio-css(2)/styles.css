@@ -1,0 +1,33 @@
+/*Reiniciar estilos de html*/
+*{
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+    color: #333333;
+    background-color: pink;
+    /*Eliminamos todos los margenes de este objeto*/
+    /*margin: 0;*/
+    /*Le agregamos un margen*/
+    margin-bottom: 20px;
+    margin-top: 10px;
+    /*un padding solo en la parte superior del texto*/
+    padding-top: 20px;
+    /*Un padding solo en el lado izquierdo del texto*/
+    padding-left: 40px;
+    /*Le damos un borde tipo solid al texto*/
+    border: 2px solid #000;
+    /*---------------------------------------------*/
+    width: auto; /*Si le asignamos auto se le saignara el 100%*/
+    height: auto;
+}
+p{
+    margin: 20px;
+    /*Le damos un border tipo dashed*/
+    border: 5px dashed red;
+    /*le damos un tamaño a los parafos*/
+    width: 400px;
+    /*Tambien se le puede asignar el alto(height)*/
+    height: 500px;
+}

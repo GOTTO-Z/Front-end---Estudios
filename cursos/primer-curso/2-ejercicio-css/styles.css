@@ -1,0 +1,19 @@
+h1{
+    color: blue;
+}
+/*Llamo a la ID*/
+#enc-3{
+    color: red;
+}
+/*Llamo a la clase*/
+.enc-green{
+    color: violet;
+}
+/*Cambi el color de la pagina a un color en especifico*/
+body{
+    background-color: cyan;
+}
+/*Tambien a un dato en especifico*/
+h1{
+    background-color: pink;
+}

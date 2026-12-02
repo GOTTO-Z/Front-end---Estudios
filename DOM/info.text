@@ -1,0 +1,10 @@
+Elemento ---> etiqueta
+documento ---> HTML/
+
+evento ---> accion (click, change, keyPress)
+
+elemento.addeventLitener(evento(ejem:click), funcion(funcion estnadar, funcion flecaha  funcion externa))
+
+funcion estnadar ==> function(){}
+funcion flecaha ==> ()=>{}
+funcion externa ==>

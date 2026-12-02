@@ -1,0 +1,40 @@
+/*le asignamos al body una fuente de letras*/
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1{
+    /*Se alineara el texto al centro de la pagina*/
+    text-align: center;
+    /*otros comandos: right(se alinea a la izquierda), left(se alinea a la derecha)*/
+    font-size: 10px;
+    /*cambiar la fuente de letras del texto*/
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+p{
+    /*justifica la poccion del texto*/
+    text-align: justify;
+    /*puedo cambiar el tamaño de los pizeles*/
+    font-size: 20px;
+    /*pone el texto en cursiba*/
+    font-style: italic;
+    /*pone el texto en negrita*/
+    /* font-weight: bold; */
+}
+
+a{
+    /*quita la linea debajo de los enlases*/
+    text-decoration: none;
+}
+
+/*El hover es un seudo selector*/
+a:hover{
+    /*cambia el color cuando paso por encima del enlase*/
+    color: darkblue;
+}
+
+/*coloca el . para señalar que es un punto*/
+.texto-1{
+    color: red;
+}
